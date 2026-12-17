@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project, provided for demonstration and evaluation purposes only, and should not be used in production.
+> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported security issues. See [SECURITY.md](SECURITY.md) for more information, and evaluate the code carefully before using it in production.
 
 # Labs-FreeRTOS-Plus-MCUBoot
 Reference example for FreeRTOS with [MCUBoot](https://github.com/mcu-tools/mcuboot) support.
